@@ -26,7 +26,7 @@ function(tag,message)
           {
             name: 'hello-server',
             image: 'docker.example.com/hello-server:' + tag,
-            imagePullPolicy: 'Never',
+            imagePullPolicy: 'Always',
             ports: [
               {
                 name: 'http',

@@ -1,3 +1,4 @@
+function(tag)
 {
   apiVersion: 'apps/v1',
   kind: 'Deployment',
